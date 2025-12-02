@@ -26,25 +26,68 @@ return (
     <section id="projects" className="space-y-6">
       <h2 className="text-2xl font-semibold">Projects</h2>
       <div className="grid gap-6 sm:grid-cols-2">
-        <div className="bg-slate-800 p-4 rounded-lg">
-          <h3 className="text-xl font-semibold">Project 1</h3>
-          <p className="text-sm text-slate-300">
-            Short description of your project.
-          </p>
-          <div className="mt-2 text-sm">
-            <a href="#" className="text-sky-400 mr-4">Live demo</a>
-            <a href="#" className="text-sky-400">GitHub</a>
-          </div>
+      <div className="bg-slate-800 p-4 rounded-lg transition-transform duration-200 hover:scale-[1.02] hover:shadow-xl hover:border hover:border-sky-400 hover:bg-slate-900">
+
+          <h3 className="text-xl font-semibold text-slate-100">
+  TaskFlow – Todo Manager
+</h3>
+<p className="text-slate-300 text-sm mt-2">
+  A responsive task manager with filters and local storage so tasks stay saved even after refresh.
+</p>
+<p className="text-slate-400 text-xs mt-3">
+  React · JavaScript · Tailwind CSS
+</p>
+
+   <div className="mt-2 text-sm flex gap-4">
+  <a
+    href="https://taskflow-todo-one.vercel.app/"
+    target="_blank"
+    rel="noreferrer"
+    className="text-sky-400 hover:text-sky-300 font-medium"
+  >
+    Live demo
+  </a>
+  <a
+    href="https://github.com/Sreemathi2428/taskflow-todo"
+    target="_blank"
+    rel="noreferrer"
+    className="text-sky-400 hover:text-sky-300 font-medium"
+  >
+    GitHub
+  </a>
+</div>
+
         </div>
 
         <div className="bg-slate-800 p-4 rounded-lg">
-          <h3 className="text-xl font-semibold">Project 2</h3>
+          <h3 className="text-xl font-semibold">Weatherly – City Weather App
+
+</h3>
           <p className="text-sm text-slate-300">
-            Short description of your second project.
+           A sleek weather dashboard to view current conditions for any city using the OpenWeatherMap API.
           </p>
+          <p className="text-slate-400 text-xs mt-3">
+ React · JavaScript · OpenWeatherMap API
+</p>
           <div className="mt-2 text-sm">
-            <a href="#" className="text-sky-400 mr-4">Live demo</a>
-            <a href="#" className="text-sky-400">GitHub</a>
+         <a
+  href="https://weatherly-weather-5l54.vercel.app/"
+  className="text-sky-400 mr-4"
+  target="_blank"
+  rel="noreferrer"
+>
+  Live demo
+</a>
+
+<a
+  href="https://github.com/Sreemathi2428/weatherly-weather"
+  className="text-sky-400"
+  target="_blank"
+  rel="noreferrer"
+>
+  GitHub
+</a>
+
           </div>
         </div>
       </div>
