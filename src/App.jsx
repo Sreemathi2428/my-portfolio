@@ -59,7 +59,7 @@ return (
 
         </div>
 
-        <div className="bg-slate-800 p-4 rounded-lg">
+        <div className="bg-slate-800 p-4 rounded-lg transition-transform duration-200 hover:scale-[1.02] hover:shadow-xl hover:border hover:border-sky-400 hover:bg-slate-900">
           <h3 className="text-xl font-semibold">Weatherly – City Weather App
 
 </h3>
