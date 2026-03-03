@@ -98,7 +98,7 @@ function App() {
               </p>
               <div className="mt-2 text-sm flex gap-4">
                 <a
-                  href="https://smart-duplicate-finder-sreemathi-2428.vercel.app"
+                  href="https://smart-duplicate-finder.vercel.app"
                   target="_blank"
                   rel="noreferrer"
                   className="text-sky-400 hover:text-sky-300 font-medium"
@@ -106,7 +106,7 @@ function App() {
                   Live demo
                 </a>
                 <a
-                  href="https://github.com/Sreemathi2428/smart-duplicate-finder"
+                  href="https://smart-duplicate-finder.vercel.app"
                   target="_blank"
                   rel="noreferrer"
                   className="text-sky-400 hover:text-sky-300 font-medium"
